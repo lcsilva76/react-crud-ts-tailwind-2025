@@ -1,0 +1,34 @@
+{
+  "produto": [
+    {
+      "id": "2",
+      "titulo": "Mouse",
+      "quantidade": 3,
+      "preco": 150
+    },
+    {
+      "id": "5b00",
+      "titulo": "Teclado",
+      "quantidade": 8,
+      "preco": 15
+    },
+    {
+      "id": "530f",
+      "titulo": "Mouse Pad",
+      "quantidade": 58,
+      "preco": 35
+    },
+    {
+      "id": "6d7f",
+      "titulo": "Joystick",
+      "quantidade": 45,
+      "preco": 127.35
+    },
+    {
+      "id": "74cf",
+      "titulo": "Grampeador",
+      "quantidade": 8,
+      "preco": 78
+    }
+  ]
+}
